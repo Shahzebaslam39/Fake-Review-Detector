@@ -1,0 +1,6 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html"
+  },
+  "buildTimeoutInMinutes": 30
+}
